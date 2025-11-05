@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justine Von Sarmiento | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+    
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Justine Von Sarmiento</span></h1>
+      <p>An aspiring <strong>IT Student & Java Developer</strong> passionate about technology and innovation.</p>
+      <button class="btn" onclick="scrollToSection('projects')">View My Work</button>
+    </div>
+    <div class="hero-img">
+      <div class="img-frame">
+        <img src="justine_photo.jpg" alt="Profile Picture">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a dedicated IT student with experience in <b>Java</b>, <b>HTML</b>, <b>CSS</b>, and <b>JavaScript</b>. 
+      My goal is to become a full-stack developer and create impactful software solutions that blend functionality and design.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card" onclick="openProject('Student Management System', 'A Java-based console app for managing students.')">
+        
+        <h3>Student Management System</h3>
+      </div>
+
+      <div class="project-card" onclick="openProject('Portfolio Website', 'A responsive portfolio using HTML, CSS, and JS.')">
+        
+        <h3>Portfolio Website</h3>
+      </div>
+
+      <div class="project-card" onclick="openProject('Login System', 'A simple login page with validation in Java.')">
+        
+        <h3>Login System</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you’re looking for a passionate and creative IT student — let’s connect!</p>
+    <div class="socials">
+      <a href="#">justinevonsarmient2@gmail.com</a>
+      <a href="#"> LinkedIn</a>
+      <a href="#"> GitHub</a>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Justine Von Sarmiento | Designed with  Passion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
